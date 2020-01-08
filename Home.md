@@ -1,0 +1,1 @@
+To use the software you might need to run it as admin since some silkroad clients run as admin too.
